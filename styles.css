@@ -1,0 +1,229 @@
+/* ==================== RESET Y TIPOGRAFÍA ==================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+}
+
+/* ==================== HEADER ==================== */
+
+.header {
+    background-color: #dadada;
+    padding: 0;
+    overflow: hidden;
+    display: table;
+    width: 100%;
+}
+
+.header__logo {
+    display: table-cell;
+    vertical-align: middle;
+    width: 10%;
+    padding: 15px 20px;
+}
+
+.header__logo-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.header__nav {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    width: 90%;
+    padding: 15px 20px;
+}
+
+.header__nav-link {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.header__nav-link:hover,
+.header__nav-link:focus {
+    background-color: #007bff;
+    border-radius: 3px;
+    color: white;
+    outline: none;
+}
+
+/* ==================== BANNER ==================== */
+
+.banner {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.banner__title {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.banner__description {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.banner__btn {
+    display: inline-block;
+    background-color: #dadada;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.banner__btn:hover,
+.banner__btn:focus {
+    background-color: #cecece;
+    outline: none;
+}
+
+/* ==================== LISTA DE PRODUCTOS ==================== */
+
+.product-list {
+    overflow: hidden;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product {
+    float: left;
+    width: 23%;
+    margin: 1%;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.product__image {
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.product__title {
+    font-size: 16px;
+    margin-bottom: 10px;
+    height: 40px;
+    overflow: hidden;
+    font-weight: bold;
+    color: #333;
+}
+
+.product__description {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.product__price {
+    font-weight: bold;
+    color: #000000;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.product__btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    font-size: 14px;
+    min-width: 100px;
+}
+
+.product__btn:hover,
+.product__btn:focus {
+    background-color: #0056b3;
+    outline: none;
+}
+
+/* ==================== FOOTER ==================== */
+
+.footer {
+    clear: both;
+    background-color: #dadada;
+    color: black;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+.footer__text {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ==================== RESPONSIVO ==================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .product {
+        width: 48%;
+        margin: 1%;
+    }
+
+    .header__logo,
+    .header__nav {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    .header__nav-link {
+        margin: 0 10px;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    .product {
+        width: 96%;
+        margin: 2%;
+    }
+
+    .banner__title {
+        font-size: 24px;
+    }
+
+    .banner__description {
+        font-size: 14px;
+    }
+
+    .header__logo,
+    .header__nav {
+        padding: 10px 0;
+    }
+}
