@@ -1,3 +1,11 @@
+/* ==================== Custom Properties ==================== */
+:root{
+    --gris: #dadada;
+    --blanco: #f5f5f5;
+    --negro: black;
+    --azul: #007bff;
+}
+
 /* ==================== RESET Y TIPOGRAFÍA ==================== */
 
 * {
@@ -7,8 +15,8 @@
 }
 
 body {
-    background-color: #f5f5f5;
-    color: #333;
+    background-color: var(--blanco);
+    color: var(--negro);
     line-height: 1.6;
     font-family: Arial, sans-serif;
 }
@@ -16,7 +24,7 @@ body {
 /* ==================== HEADER ==================== */
 
 .header {
-    background-color: #dadada;
+    background-color: var(--gris);
     padding: 0;
     display: flex;
     flex-flow: row nowrap;
@@ -41,7 +49,7 @@ body {
 }
 
 .header__nav-link {
-    color: rgb(0, 0, 0);
+    color: var(--negro);
     text-decoration: none;
     margin-left: 15px;
     padding: 5px 10px;
@@ -51,17 +59,17 @@ body {
 
 .header__nav-link:hover,
 .header__nav-link:focus {
-    background-color: #007bff;
+    background-color: var(--azul);
     border-radius: 3px;
-    color: white;
+    color: var(--blanco);
     outline: none;
 }
 
 /* ==================== BANNER ==================== */
 
 .banner {
-    background-color: #007bff;
-    color: white;
+    background-color: var(--azul);
+    color: var(--blanco);
     display: flex;
     justify-content: space-evenly;
     align-items: center;
@@ -81,8 +89,8 @@ body {
 }
 
 .banner__btn {
-    background-color: #dadada;
-    color: black;
+    background-color: var(--gris);
+    color: var(--negro);
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 3px;
@@ -111,7 +119,7 @@ body {
 .product {
     width: 23%;
     margin: 1%;
-    background-color: white;
+    background-color: var(--blanco);
     border-radius: 5px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     padding: 15px;
@@ -146,14 +154,14 @@ body {
 
 .product__price {
     font-weight: bold;
-    color: #000000;
+    color: var(--negro);
     margin: 10px 0;
     font-size: 18px;
 }
 
 .product__btn {
-    /* background-color: #007bff; */
-    color: white;
+    background-color: var(--azul);
+    color: var(--blanco);
     text-decoration: none;
     padding: 8px 16px;
     border-radius: 3px;
@@ -170,8 +178,8 @@ body {
 /* ==================== FOOTER ==================== */
 
 .footer {
-    background-color: #dadada;
-    color: black;
+    background-color: var(--gris);
+    color: var(--negro);
     text-align: center;
     padding: 20px 0;
     margin-top: 40px;
@@ -198,7 +206,6 @@ body {
 
     .header__logo,
     .header__nav {
-        float: none;
         width: 100%;
         text-align: center;
         padding: 5px 0;
